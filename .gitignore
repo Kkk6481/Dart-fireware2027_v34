@@ -1,0 +1,45 @@
+# ===== Keil MDK / EIDE 构建产物 =====
+MDK-ARM/build/
+MDK-ARM/obj/
+MDK-ARM/bin/
+MDK-ARM/out/
+MDK-ARM/A133P_Dart/
+*.o
+*.d
+*.crf
+*.dep
+*.dox
+*.lnp
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.htm
+*.build_log.htm
+*.sct
+*.scvd.bak
+
+# Keil / EIDE 用户级本地文件
+*.uvguix.*
+*.uvoptx.bak
+MDK-ARM/JLinkLog.txt
+MDK-ARM/.eide/log/
+MDK-ARM/.eide.usr.ctx.json
+MDK-ARM/.vscode/launch.json
+MDK-ARM/.settings/
+
+# 调试器日志
+*.log
+*.log.*
+
+# IDE / 系统
+.vscode/ipch/
+*.VSCodeCounter/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CubeMX 备份
+*.mxbak
+*_ioc.bak
